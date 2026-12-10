@@ -64,4 +64,9 @@
 
 		reverse_proxy http://moby-cms:8080
 	}
+
+	@taiga host taiga.{$DOMAIN}
+	handle @taiga {
+		reverse_proxy taiga-gateway:80
+	}
 }
