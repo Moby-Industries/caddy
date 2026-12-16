@@ -70,7 +70,7 @@
 		reverse_proxy taiga-gateway:80
 	}
 
-	@ezcom host ezcom.${$DOMAIN} 
+	@ezcom host ezcom.{$DOMAIN}
 	handle @ezcom {
     	reverse_proxy ezcom-programming-relay:8080
 	}
